@@ -70,7 +70,7 @@ class LONABAdapter:
         if not api_key:
             raise ValueError("GEMINI_API_KEY manquant dans les variables d'environnement")
         self.client = genai.Client(api_key=api_key)
-        self.vision_model = config.get("gemini", {}).get("vision_model", "gemini-2.5-flash")
+        self.vision_model = config.get("gemini", {}).get("vision_model", "gemini-3.5-flash-lite")
         self.max_tokens = config.get("gemini", {}).get("max_tokens", 8192)
         logger.info("✅ LONABAdapter initialisé avec Gemini Vision")
 

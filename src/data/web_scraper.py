@@ -83,7 +83,7 @@ class WebScraper:
 
         api_key = os.getenv("GEMINI_API_KEY")
         self.client = genai.Client(api_key=api_key)
-        self.model = config.get("gemini", {}).get("model", "gemini-2.5-flash")
+        self.model = config.get("gemini", {}).get("model", "gemini-3.5-flash-lite")
         self._last_gemini_call = 0.0
 
         logger.info("✅ WebScraper initialisé — 4 sources")
